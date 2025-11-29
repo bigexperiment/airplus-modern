@@ -1,50 +1,113 @@
-AirPlus Nepal — modern web app
+# AirPlus Nepal - Travels & Treks Website
 
-## Stack
-- Next.js App Router (TypeScript)
-- Tailwind (with CSS variables theme)
-- Plus Jakarta Sans font
-- Framer Motion, Radix Primitives, Lucide icons
+A modern, simplified Next.js website for AirPlus Nepal trekking and tours company.
 
-## Run locally
+## Features
+
+- ✅ **Simplified Design** - Clean, minimal, and focused on content
+- ✅ **Content Management** - All text content in easy-to-edit JSON files
+- ✅ **Organized Assets** - Images organized by type (treks, tours, gallery)
+- ✅ **Easy to Update** - Update content without touching code
+- ✅ **Responsive** - Works perfectly on all devices
+- ✅ **Fast** - Optimized images and lazy loading
+
+## Structure
+
+```
+public/
+├── assets/
+│   └── images/
+│       ├── hero.png          # Hero section image
+│       ├── treks/            # Trek cover images
+│       ├── tours/            # Tour images
+│       └── gallery/          # Gallery photos
+│
+└── content/
+    └── config/               # All content configuration
+        ├── site.json         # Site metadata
+        ├── home.json         # Home page content
+        ├── contact.json      # Contact information
+        ├── treks.json        # Trek listings
+        ├── tours.json        # Tour listings
+        └── gallery.json      # Gallery images
+```
+
+## Getting Started
+
+1. Install dependencies:
 ```bash
-cd web
-npm i
+npm install
+```
+
+2. Run the development server:
+```bash
 npm run dev
-# visit http://localhost:3000 (dev server prints actual port)
 ```
 
-## Content structure
-Static content and images are stored under `public/information` so they can be statically served and imported by JSON paths:
-- `public/information/home.json`
-- `public/information/contact.json`
-- `public/information/director.json`
-- `public/information/treks/*.json`
-- `public/information/assets/*` (images)
+3. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Routes
-- `/` Home: hero, activities, featured treks, tours, testimonials, gallery, review CTA
-- `/treks` All treks (auto-reads `treks/*.json`)
-- `/treks/[slug]` Trek detail (SSG with `generateStaticParams`)
-- `/contact` Contact info + representatives
-- `/director` Director profile and message
+## Updating Content
 
-## Design system
-- Dark minimal base with subtle noise and glass surfaces
-- Accent colors: primary cyan `--primary`, secondary mint `--accent`
-- Global utility classes: `section`, `container-px`, `glass`, `bg-noise`
+### Update Text Content
+Edit the JSON files in `public/content/config/`:
+- `home.json` - Home page text, hero, testimonials
+- `contact.json` - Contact details, office info
+- `treks.json` - Trek listings with images and durations
+- `tours.json` - Tour listings
+- `gallery.json` - Gallery image paths
 
-## Editing content
-Update JSON in `public/information/*.json`. No rebuild needed during `dev`.
+### Add a New Trek
+1. Add cover image to `public/assets/images/treks/`
+2. Edit `public/content/config/treks.json`
+3. Add entry to the `featured` or `all` array
 
-## Build
+### Update Images
+- Trek images: `public/assets/images/treks/`
+- Tour images: `public/assets/images/tours/`
+- Gallery images: `public/assets/images/gallery/`
+- Hero image: `public/assets/images/hero.png`
+
+## Technology Stack
+
+- **Next.js 15** - React framework
+- **TypeScript** - Type safety
+- **Tailwind CSS** - Styling
+- **Framer Motion** - Animations
+- **Radix UI** - Accessible components
+
+## Build for Production
+
 ```bash
-cd web
 npm run build
+npm start
 ```
 
-## Deploy
-Any static hosting or Vercel works:
-- Set project root to `web/`
-- Build command: `npm run build`
-- Output directory: `.next`
+## Project Structure
+
+```
+src/
+├── app/                    # Next.js app directory
+│   ├── page.tsx           # Home page
+│   ├── layout.tsx         # Root layout
+│   ├── treks/             # Treks pages
+│   └── contact/           # Contact page
+│
+├── components/            # React components
+│   ├── Navbar.tsx        # Navigation
+│   ├── Footer.tsx        # Footer
+│   ├── Hero.tsx          # Hero section
+│   ├── TrekCard.tsx      # Trek card component
+│   └── ...
+│
+└── lib/                   # Utilities
+    └── content.ts         # Content loading helpers
+```
+
+## Content Management
+
+All website text is stored in JSON files, making it easy for non-technical users to update:
+- No code changes needed for text updates
+- Version controlled with Git
+- Easy to translate/localize in the future
+
+See [STRUCTURE.md](./STRUCTURE.md) for detailed documentation.

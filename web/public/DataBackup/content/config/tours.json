@@ -1,0 +1,62 @@
+{
+  "featured": [
+    {
+      "name": "Kathmandu & Nagarkot",
+      "slug": "kathmandu-nagarkot",
+      "duration": "4 Days",
+      "image": "/assets/images/tours/kathmandu-nagarkot.jpg"
+    },
+    {
+      "name": "Kathmandu & Pokhara",
+      "slug": "kathmandu-pokhara",
+      "duration": "5 Days",
+      "image": "/assets/images/tours/kathmandu-pokhara.jpg"
+    },
+    {
+      "name": "Kathmandu & Chitwan",
+      "slug": "kathmandu-chitwan",
+      "duration": "6 Days",
+      "image": "/assets/images/tours/kathmandu-chitwan.jpg"
+    },
+    {
+      "name": "Kathmandu & Lumbini",
+      "slug": "kathmandu-lumbini",
+      "duration": "5 Days",
+      "image": "/assets/images/tours/kathmandu-lumbini.jpg"
+    }
+  ],
+  "adventure": [
+    {
+      "name": "Paragliding in Pokhara",
+      "slug": "paragliding-pokhara",
+      "duration": "1 Day",
+      "category": "Adventure"
+    },
+    {
+      "name": "Bungee Jumping in Pokhara",
+      "slug": "bungee-jumping-pokhara",
+      "duration": "1 Day",
+      "category": "Adventure"
+    },
+    {
+      "name": "Rafting in Nepal",
+      "slug": "rafting-nepal",
+      "duration": "1-2 Days",
+      "category": "Adventure"
+    }
+  ],
+  "helicopter": [
+    {
+      "name": "Everest Base Camp Helicopter Tour",
+      "slug": "everest-helicopter-tour",
+      "duration": "2 Hours",
+      "category": "Helicopter"
+    },
+    {
+      "name": "Annapurna Base Camp Helicopter Tour",
+      "slug": "annapurna-helicopter-tour",
+      "duration": "2 Hours",
+      "category": "Helicopter"
+    }
+  ]
+}

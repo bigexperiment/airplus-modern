@@ -1,0 +1,95 @@
+{
+  "hero": {
+    "title": "Discover the Magic of Nepal",
+    "subtitle": "Embark on unforgettable adventures through the Himalayas with expert guides and authentic experiences",
+    "cta": {
+      "primary": "Explore Treks",
+      "secondary": "Cultural Tours"
+    }
+  },
+  "stats": [
+    { "value": "12+", "label": "Years of Experience" },
+    { "value": "100+", "label": "Curated Treks" },
+    { "value": "25+", "label": "Local Guides" },
+    { "value": "24/7", "label": "Support" }
+  ],
+  "activities": [
+    { 
+      "name": "Trekking", 
+      "description": "Explore iconic trails from Everest to Annapurna with certified guides"
+    },
+    { 
+      "name": "Cultural Tours", 
+      "description": "Immerse in rich traditions, heritage sites, and authentic experiences"
+    },
+    { 
+      "name": "Adventure Sports", 
+      "description": "Paragliding, rafting, bungee jumping in stunning Himalayan settings"
+    }
+  ],
+  "sections": {
+    "treks": {
+      "title": "Featured Treks",
+      "viewAll": "View all",
+      "description": "Hand-picked Himalayan adventures for every level"
+    },
+    "tours": {
+      "title": "Cultural Tours",
+      "description": "Discover Nepal's rich cultural heritage and stunning landscapes"
+    },
+    "why": {
+      "title": "Why AirPlus Nepal",
+      "features": [
+        {
+          "title": "Certified & Trusted",
+          "description": "Registered company with valid tourism licenses and decades of operational expertise"
+        },
+        {
+          "title": "Local Expertise",
+          "description": "Local, trained guides with deep knowledge of trails, culture, and safety protocols"
+        },
+        {
+          "title": "Tailor-Made Itineraries",
+          "description": "We customize routes, acclimatization schedules, and logistics to fit your fitness level and time"
+        },
+        {
+          "title": "Safety First",
+          "description": "Reliable communication, comprehensive emergency plans, and ethical operations throughout your journey"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready for the Himalayas?",
+      "description": "Tell us your dates and goals—get a free custom plan tailored to your adventure",
+      "button": "Start planning"
+    },
+    "reviews": {
+      "title": "What Travelers Say",
+      "score": 4.8,
+      "count": "150+ happy travelers",
+      "button": "Plan your trip"
+    },
+    "gallery": {
+      "title": "Moments from Nepal",
+      "description": "Captured memories from our treks and tours across the Himalayas"
+    },
+    "plan": {
+      "title": "Plan Your Trek",
+      "description": "Tell us your dates and goals. We'll craft an itinerary that matches your pace and acclimatization needs"
+    }
+  },
+  "testimonials": [
+    {
+      "name": "Ethan Carter",
+      "text": "AirPlus Nepal turned my Nepal dreams into an unforgettable reality. Absolutely stellar service from start to finish!"
+    },
+    {
+      "name": "Abigail Johnson",
+      "text": "From the majestic Himalayas to the cultural richness of Kathmandu, every moment was perfect. Highly recommended!"
+    },
+    {
+      "name": "Mark Thompson",
+      "text": "The guides were knowledgeable, the routes were spectacular, and the entire experience exceeded expectations."
+    }
+  ]
+}

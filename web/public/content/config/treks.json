@@ -1,0 +1,158 @@
+{
+  "featured": [
+    {
+      "name": "Everest Base Camp Trek",
+      "slug": "everest-base-camp",
+      "duration": "14 Days",
+      "region": "Everest",
+      "image": "/assets/images/treks/everest-base-camp.jpg",
+      "featured": true
+    },
+    {
+      "name": "Annapurna Base Camp Trek",
+      "slug": "annapurna-base-camp",
+      "duration": "14 Days",
+      "region": "Annapurna",
+      "image": "/assets/images/treks/annapurna-base-camp.jpg",
+      "featured": true
+    },
+    {
+      "name": "Annapurna Circuit Trek",
+      "slug": "annapurna-circuit",
+      "duration": "12 Days",
+      "region": "Annapurna",
+      "image": "/assets/images/treks/annapurna-circuit.jpg",
+      "featured": true
+    },
+    {
+      "name": "Manaslu Circuit Trek",
+      "slug": "manaslu-circuit",
+      "duration": "14 Days",
+      "region": "Manaslu",
+      "image": "/assets/images/treks/manaslu-circuit.jpg",
+      "featured": true
+    },
+    {
+      "name": "Poon Hill Trek",
+      "slug": "poon-hill",
+      "duration": "8 Days",
+      "region": "Annapurna",
+      "image": "/assets/images/treks/poon-hill.jpg",
+      "featured": true
+    },
+    {
+      "name": "Mardi Himal Trek",
+      "slug": "mardi-himal",
+      "duration": "9 Days",
+      "region": "Annapurna",
+      "image": "/assets/images/treks/mardi-himal.jpg",
+      "featured": true
+    },
+    {
+      "name": "Gokyo Lake Trek",
+      "slug": "gokyo-lake",
+      "duration": "13 Days",
+      "region": "Everest",
+      "image": "/assets/images/treks/gokyo-lake.jpg",
+      "featured": true
+    },
+    {
+      "name": "Langtang Valley Trek",
+      "slug": "langtang-valley",
+      "duration": "10 Days",
+      "region": "Langtang",
+      "image": "/assets/images/treks/langtang-valley.jpg",
+      "featured": true
+    }
+  ],
+  "all": [
+    {
+      "name": "Everest Base Camp Trek",
+      "slug": "everest-base-camp",
+      "duration": "14 Days",
+      "region": "Everest",
+      "image": "/assets/images/treks/everest-base-camp.jpg",
+      "featured": true
+    },
+    {
+      "name": "Gokyo Valley Circuit Trek",
+      "slug": "gokyo-valley-circuit",
+      "duration": "13 Days",
+      "region": "Everest",
+      "image": "/assets/images/treks/gokyo-lake.jpg",
+      "featured": false
+    },
+    {
+      "name": "Three Passes Trek",
+      "slug": "three-passes-trek",
+      "duration": "18 Days",
+      "region": "Everest",
+      "image": "/assets/images/treks/everest-base-camp.jpg",
+      "featured": false
+    },
+    {
+      "name": "Annapurna Base Camp Trek",
+      "slug": "annapurna-base-camp",
+      "duration": "14 Days",
+      "region": "Annapurna",
+      "image": "/assets/images/treks/annapurna-base-camp.jpg",
+      "featured": true
+    },
+    {
+      "name": "Annapurna Circuit Trek",
+      "slug": "annapurna-circuit",
+      "duration": "12 Days",
+      "region": "Annapurna",
+      "image": "/assets/images/treks/annapurna-circuit.jpg",
+      "featured": true
+    },
+    {
+      "name": "Mardi Himal Trek",
+      "slug": "mardi-himal",
+      "duration": "9 Days",
+      "region": "Annapurna",
+      "image": "/assets/images/treks/mardi-himal.jpg",
+      "featured": true
+    },
+    {
+      "name": "Poon Hill Trek",
+      "slug": "poon-hill",
+      "duration": "8 Days",
+      "region": "Annapurna",
+      "image": "/assets/images/treks/poon-hill.jpg",
+      "featured": true
+    },
+    {
+      "name": "Khopra Danda Trek",
+      "slug": "khopra-danda",
+      "duration": "12 Days",
+      "region": "Annapurna",
+      "image": "/assets/images/treks/annapurna-base-camp.jpg",
+      "featured": false
+    },
+    {
+      "name": "Manaslu Circuit Trek",
+      "slug": "manaslu-circuit",
+      "duration": "14 Days",
+      "region": "Manaslu",
+      "image": "/assets/images/treks/manaslu-circuit.jpg",
+      "featured": true
+    },
+    {
+      "name": "Langtang Valley Trek",
+      "slug": "langtang-valley",
+      "duration": "10 Days",
+      "region": "Langtang",
+      "image": "/assets/images/treks/langtang-valley.jpg",
+      "featured": true
+    },
+    {
+      "name": "Upper Mustang Trek",
+      "slug": "upper-mustang",
+      "duration": "17 Days",
+      "region": "Mustang",
+      "image": "/assets/images/treks/annapurna-circuit.jpg",
+      "featured": false
+    }
+  ]
+}
